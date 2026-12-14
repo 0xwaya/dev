@@ -3,7 +3,9 @@ import wayalabsMark from "../assets/wayalabs-mark.png";
 import waya0xMark from "../assets/0xwaya-mark.webp";
 import devrelLogo from "../assets/devrellogo.webp";
 
+import aiFactory from "../assets/shots/ai-factory.webp";
 import wayalabs from "../assets/shots/wayalabs.webp";
+import wayatours from "../assets/shots/wayatours.webp";
 import queencity from "../assets/shots/queencity.webp";
 import urbanstone from "../assets/shots/urbanstone.webp";
 import ceoAgent from "../assets/shots/ceo-agent.webp";
@@ -33,7 +35,9 @@ export const brand = { portrait, wayalabsMark, waya0xMark };
 export const logos = { wayalabs: wayalabsMark, devrel: devrelLogo };
 
 export const shots = {
+  aiFactory,
   wayalabs,
+  wayatours,
   queencity,
   urbanstone,
   ceoAgent,

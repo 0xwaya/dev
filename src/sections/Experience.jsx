@@ -22,7 +22,7 @@ const Logo = ({ name, company }) =>
 const Experience = () => (
   <section id="experience" className="section">
     <SectionHeading eyebrow="Experience" title="Where I have worked">
-      Current studio work and the production systems I run.
+      Studio work led by agents, orchestration, and delivery.
     </SectionHeading>
 
     <ol className="mt-10 space-y-5">

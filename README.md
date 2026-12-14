@@ -2,11 +2,13 @@
 
 Single-page portfolio and résumé for **Edward Mercado** (`0xwaya`), founder of [WayaLabs](https://wayalabs.com). Live at [emresume.vercel.app](https://emresume.vercel.app).
 
-This repository is not the studio site. The studio lives at [wayalabs.com](https://wayalabs.com) ([0xwaya/wayalabs](https://github.com/0xwaya/wayalabs)).
+This repository is not the studio site. The studio lives at [wayalabs.com](https://wayalabs.com) ([wayalabs/wayalabs](https://github.com/wayalabs/wayalabs)).
 
 ## What the page shows
 
-Hero, WayaLabs capabilities and process, the Urban Stone Collective production backend (Next.js, Resend, Supabase CRM, Ollama, permit lead-sourcer), selected work with thumbnails, GitHub highlights, experience, stack, credentials (certificates, POAPs minted on Gnosis, Sololearn, freeCodeCamp), and contact. `/play` is a small chat assistant that answers questions about the portfolio.
+Hero, then AI agents, orchestration, and delivery. Selected work leads with AI Factory. Urban Stone Collective is one tech-build card (lead system and automation, case study on wayalabs.com). Also GitHub highlights, experience, stack, credentials (certificates, POAPs minted on Gnosis, Sololearn, freeCodeCamp), and contact. `/play` is a small chat assistant that answers questions about the portfolio.
+
+Public repos that moved to the `wayalabs` org are linked there. `urbanstone`, `wayatours` and `stone-estimator` are private and are not linked as browsable source.
 
 Work is labelled honestly: **Live** (running client or studio sites), **Research** (agents and orchestration, not a client offer), **Template** and **Earlier work**. No invented metrics.
 

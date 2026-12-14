@@ -1,13 +1,13 @@
 import { BsGithub, BsLinkedin, BsTwitterX } from "react-icons/bs";
 import { HiOutlineArrowDownTray, HiOutlineArrowUpRight, HiOutlineMapPin } from "react-icons/hi2";
 import { brand } from "../data/assets";
-import { certifications, profile, projects, RESUME_PDF } from "../data/profile";
+import { certifications, process, profile, projects, RESUME_PDF } from "../data/profile";
 import Reveal from "../components/ui/Reveal";
 
 const stats = [
   { value: projects.filter((p) => p.status === "live" && p.live).length, label: "live sites online" },
   { value: "16", label: "agents in the research orchestrator" },
-  { value: "2", label: "production platforms on Next.js and Supabase" },
+  { value: String(process.length), label: "steps from discovery to handoff" },
   { value: certifications.length, label: "certifications" },
 ];
 
@@ -72,7 +72,7 @@ const Hero = () => (
           <img src={brand.wayalabsMark} alt="" width="40" height="40" className="h-10 w-10 rounded-lg" />
           <div className="min-w-0">
             <p className="truncate text-sm font-semibold text-white">WayaLabs</p>
-            <p className="truncate text-xs text-muted">Chatbots, lead systems, platforms · agents in research</p>
+            <p className="truncate text-xs text-muted">AI agents, orchestration, and delivery</p>
           </div>
         </div>
       </Reveal>

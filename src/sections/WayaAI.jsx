@@ -8,9 +8,9 @@ const byId = Object.fromEntries(projects.map((p) => [p.id, p]));
 
 const WayaAI = () => (
   <section id="ai" className="section">
-    <SectionHeading eyebrow="WayaLabs · AI & engineering" title="What I build at WayaLabs">
-      Chatbots, lead systems and platforms are live for local businesses. Multi-agent orchestration and sandboxed
-      agent runtimes are research, labelled as such.
+    <SectionHeading eyebrow="WayaLabs · AI & engineering" title="Agents, orchestration, and delivery">
+      AI agents and multi-agent orchestration lead. Delivery and management is a one-week discovery, then prototype,
+      deploy and handoff. Research stays labelled as research.
     </SectionHeading>
 
     <ul className="mt-6 flex flex-wrap gap-3 text-xs text-muted" aria-label="Status legend">

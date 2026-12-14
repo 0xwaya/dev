@@ -13,7 +13,7 @@ export const profile = {
   email: "admin@wayalabs.com",
   tagline: "I build practical software that connects AI, automation, and real business.",
   summary:
-    "Founder of WayaLabs, a Cincinnati studio that builds custom software, websites and AI integrations for small businesses. Full-stack engineer in Python, TypeScript, Next.js and Supabase. I also own Urban Stone Collective and run its production backend: Next.js on Vercel, a private Supabase CRM, Resend email, an Ollama chat assistant and an unattended permit lead-sourcer. Agent and orchestration research is kept separate from client delivery.",
+    "Founder of WayaLabs in Cincinnati. I lead with AI agents and orchestration, and with delivery and management: a one-week discovery, a written brief and a go or no-go, then prototype, deploy and handoff. AI Factory is the flagship agent platform (Next.js 16 and Neon). The CEO Agent System is public research, a 16-agent LangGraph hierarchy. Urban Stone Collective is a separate tech build: a lead system and automation, with a case study on wayalabs.com.",
   links: {
     site: { label: "wayalabs.com", href: "https://wayalabs.com" },
     linkedin: { label: "linkedin.com/in/0xwaya", href: "https://www.linkedin.com/in/0xwaya/" },
@@ -38,17 +38,15 @@ export const profile = {
   ],
 };
 
-// Snapshot of github.com/0xwaya (Nov 2026): profile counts and the stats card on the profile README.
+// Snapshot of github.com/0xwaya (Dec 2026) from GET /users/0xwaya.
+// Public repos and followers only. Commit, pull-request and star totals are not on the user object
+// and are left out rather than taken from search or a generated stats card.
 export const github = {
-  bio: "Founder, WayaLabs. AI solutions studio: live chatbots and web platforms.",
+  bio: "Building trustworthy LLM agents at WayaLabs: secure, auditable AI that runs real businesses. Open-source contributor.",
   joined: "Feb 2018",
-  repos: 36,
-  followers: 49,
-  stars: 18,
-  commits: "1.1k",
-  pullRequests: 61,
-  contributedTo: 14,
-  languages: ["TypeScript", "Solidity", "JavaScript", "MDX", "Python"],
+  repos: 33,
+  followers: 51,
+  languages: ["Solidity", "JavaScript", "TypeScript", "MDX"],
 };
 
 export const statuses = {
@@ -58,79 +56,16 @@ export const statuses = {
   archive: { label: "Earlier work", hint: "Prior public build" },
 };
 
-// Urban Stone Collective production backend. Facts from https://wayalabs.com/case-studies/urban-stone
-export const infrastructure = {
-  title: "Urban Stone Collective: production backend",
-  intro:
-    "I own Urban Stone and run its stack in production. Every inbound lead lands in the sales inbox first, then in a private CRM, with no manual copying.",
-  live: "https://urbanstone.co",
-  caseStudy: "https://wayalabs.com/case-studies/urban-stone",
-  inputs: [
-    { label: "Quote form", note: "Website" },
-    { label: "Onyx chat", note: "Ollama + company playbook" },
-    { label: "Contractor estimates", note: "Trade partners" },
-    { label: "Permit lead-sourcer", note: "Scheduled, unattended" },
-  ],
-  pipeline: [
-    { step: "Intake", title: "Next.js on Vercel", text: "Pages router, React 19. English and Spanish (/es) from one site." },
-    { step: "Notify", title: "Resend to sales@", text: "Quote, chat and estimate leads are emailed to the sales inbox." },
-    { step: "Store", title: "Private Supabase CRM", text: "Saved only after the email succeeds. Matched to an existing contact by email, phone or company." },
-  ],
-  modules: [
-    {
-      title: "Onyx chat assistant",
-      text: "Answers through Ollama using Urban Stone's playbook as the prompt, and can hand a project to the sales inbox.",
-      tags: ["Ollama", "Prompt playbook"],
-    },
-    {
-      title: "Permit lead-sourcer",
-      text: "Unattended job for Hamilton County, Cincinnati and Butler County permits. Emails matches to sales and files them in the same CRM. It never contacts the contractor.",
-      tags: ["Scheduled job", "Node.js", "Supabase"],
-    },
-    {
-      title: "Contractor portal",
-      text: "Magic-link sign-in for trade partners, Supabase access control and Resend mail.",
-      tags: ["Supabase Auth", "Resend"],
-    },
-    {
-      title: "Search and structure",
-      text: "Schema.org HomeAndConstructionBusiness, Service and FAQPage markup, a coverage page and a Spanish-language page.",
-      tags: ["Schema.org", "SEO", "i18n"],
-    },
-  ],
-  note: "The repository is private; the live site and case study are public.",
-};
-
 export const capabilities = [
   {
-    id: "chatbots",
-    short: "Onyx assistant on urbanstone.co (Ollama) answers visitors and emails the sales inbox.",
-    title: "AI chatbots",
+    id: "agents",
+    short: "AI Factory: flagship agent platform on Next.js 16 and Neon. Live demo; the repo marks it as a prototype.",
+    title: "AI agents",
     status: "live",
     summary:
-      "Custom chat assistants that ship inside lead systems. Onyx on urbanstone.co answers visitors and emails the sales inbox, running on Ollama.",
-    tags: ["Ollama", "Next.js", "Supabase"],
-    project: "urban-stone",
-  },
-  {
-    id: "lead-systems",
-    short: "Intake or chat, email, private CRM and an unattended permit lead-sourcer.",
-    title: "Lead systems",
-    status: "live",
-    summary:
-      "Intake or chat, email, a private CRM and one scheduled job. Urban Stone adds an unattended permit lead-sourcer for Cincinnati and Northern Kentucky.",
-    tags: ["Next.js", "Node.js", "Supabase"],
-    project: "urban-stone",
-  },
-  {
-    id: "platforms",
-    short: "Queen City Soundboard: Next.js 16, React 19, Zod, Supabase; local calendar, reviewed submissions.",
-    title: "AI-ready web platforms",
-    status: "live",
-    summary:
-      "Queen City Soundboard: Next.js 16, React 19, TypeScript and Zod on Supabase, with a local calendar, official ticket links, structured data and reviewed submissions.",
-    tags: ["Next.js 16", "React 19", "Zod", "Supabase"],
-    project: "queen-city-soundboard",
+      "AI Factory is the flagship agent-business platform: reusable agents and solution patterns on Next.js 16 and Neon. The public repo calls the deployment a live demo and a prototype.",
+    tags: ["Next.js 16", "Neon", "TypeScript"],
+    project: "ai-factory",
   },
   {
     id: "orchestration",
@@ -143,6 +78,16 @@ export const capabilities = [
     project: "ceo-agent-system",
   },
   {
+    id: "delivery",
+    short: "One-week discovery with a written brief, then prototype, deploy and handoff.",
+    title: "Delivery and management",
+    status: "live",
+    summary:
+      "A one-week discovery sprint ends in a written brief and a go or no-go. Then prototype, deploy and handoff, with clear scope and boundaries at each step.",
+    tags: ["Discovery", "Prototype", "Deploy", "Handoff"],
+    project: null,
+  },
+  {
     id: "runtimes",
     short: "Echo (OpenClaw) in a sandbox with gated tools; Grok operators with human approval before any push.",
     title: "Sandboxed agent runtimes",
@@ -153,14 +98,24 @@ export const capabilities = [
     project: "echo",
   },
   {
-    id: "delivery",
-    short: "One-week discovery with a written brief, then prototype, deploy and handoff.",
-    title: "Reviewable delivery",
+    id: "platforms",
+    short: "Queen City Soundboard: Next.js 16, React 19, Zod, Supabase; local calendar, reviewed submissions.",
+    title: "AI-ready web platforms",
     status: "live",
     summary:
-      "A one-week discovery sprint ends in a written brief and a go or no-go. Then prototype, deploy and handoff, with clear scope and boundaries at each step.",
-    tags: ["Discovery", "Prototype", "Deploy", "Handoff"],
-    project: null,
+      "Queen City Soundboard: Next.js 16, React 19, TypeScript and Zod on Supabase, with a local calendar, official ticket links, structured data and reviewed submissions.",
+    tags: ["Next.js 16", "React 19", "Zod", "Supabase"],
+    project: "queen-city-soundboard",
+  },
+  {
+    id: "lead-systems",
+    short: "Urban Stone tech build: lead system and automation. Case study on wayalabs.com. Private repository.",
+    title: "Lead systems",
+    status: "live",
+    summary:
+      "Urban Stone Collective is one tech build: a lead system and automation, with the case study at wayalabs.com. The repository is private.",
+    tags: ["Next.js", "Supabase", "Node.js"],
+    project: "urban-stone",
   },
 ];
 
@@ -174,17 +129,44 @@ export const process = [
 // image keys resolve to bundled thumbnails in src/data/assets.js
 export const projects = [
   {
-    id: "wayalabs",
-    name: "WayaLabs",
-    short: "Studio site: lead systems, chatbots, platforms, case studies.",
+    id: "ai-factory",
+    name: "AI Factory",
+    short: "Flagship agent platform. Next.js 16 and Neon. Live demo; the repo marks it as a prototype.",
     status: "live",
     category: "ai",
     featured: true,
-    blurb: "Studio site for lead systems, chatbots and platforms, with case studies and a discovery-first offer.",
+    blurb:
+      "Flagship agent-business platform: reusable agents and solution patterns. Next.js 16 and Neon. Deployed as a live demo; the repository marks it as a prototype.",
+    stack: ["Next.js 16", "React 19", "Neon"],
+    image: "aiFactory",
+    live: "https://ai-factory-pink.vercel.app",
+    repo: "https://github.com/wayalabs/ai-factory",
+  },
+  {
+    id: "ceo-agent-system",
+    name: "CEO Agent System",
+    short: "LangGraph orchestrator v0.8.3, 16 agents, Socket.IO dashboard.",
+    status: "research",
+    category: "ai",
+    featured: true,
+    blurb: "LangGraph orchestrator v0.8.3: 16 agents across CEO, CTO and CFO tiers, a Socket.IO dashboard and reviewable artifacts.",
+    stack: ["LangGraph", "Python", "Flask", "Socket.IO"],
+    image: "ceoAgent",
+    repo: "https://github.com/wayalabs/ceo-agent-system",
+    caseStudy: "https://wayalabs.com/lab/ceo-agent",
+  },
+  {
+    id: "wayalabs",
+    name: "WayaLabs",
+    short: "Studio site: agents, delivery, and case studies.",
+    status: "live",
+    category: "ai",
+    featured: true,
+    blurb: "Studio site for agent systems, delivery and case studies, with a discovery-first offer.",
     stack: ["Next.js 16", "TypeScript", "Tailwind 4"],
     image: "wayalabs",
     live: "https://wayalabs.com",
-    repo: "https://github.com/0xwaya/wayalabs",
+    repo: "https://github.com/wayalabs/wayalabs",
   },
   {
     id: "queen-city-soundboard",
@@ -197,34 +179,36 @@ export const projects = [
     stack: ["Next.js 16", "React 19", "Supabase", "Zod"],
     image: "queencity",
     live: "https://queencitysoundboard.com",
-    repo: "https://github.com/0xwaya/queencity-soundboard",
+    repo: "https://github.com/wayalabs/queencity-soundboard",
     caseStudy: "https://wayalabs.com/case-studies/queen-city-soundboard",
   },
   {
     id: "urban-stone",
     name: "Urban Stone Collective",
-    short: "Production backend: Resend, private Supabase CRM, Ollama chat, permit lead-sourcer.",
+    short: "Tech build: lead system and automation. Case study on wayalabs.com. Private repository.",
     status: "live",
     category: "ai",
     featured: true,
-    blurb: "Production backend: quote and chat intake to Resend email, then a private Supabase CRM, an Ollama chat assistant, a contractor portal and an unattended permit lead-sourcer.",
-    stack: ["Next.js", "Ollama", "Supabase", "Node.js"],
+    blurb:
+      "Tech build for the countertop company: a lead system and automation. The case study is on wayalabs.com. The repository is private.",
+    stack: ["Next.js", "Supabase", "Node.js"],
     image: "urbanstone",
     live: "https://urbanstone.co",
     caseStudy: "https://wayalabs.com/case-studies/urban-stone",
+    note: "Private repository",
   },
   {
-    id: "ceo-agent-system",
-    name: "CEO Agent System",
-    short: "LangGraph orchestrator v0.8.3, 16 agents, Socket.IO dashboard.",
-    status: "research",
-    category: "ai",
+    id: "wayatours",
+    name: "Wayatours",
+    short: "Custom, adventure and cultural tours across Latin America. Private repository.",
+    status: "live",
+    category: "web",
     featured: true,
-    blurb: "LangGraph orchestrator v0.8.3: 16 agents across CEO, CTO and CFO tiers, a Socket.IO dashboard and reviewable artifacts.",
-    stack: ["LangGraph", "Python", "Flask", "Socket.IO"],
-    image: "ceoAgent",
-    repo: "https://github.com/0xwaya/ceo-agent-system",
-    caseStudy: "https://wayalabs.com/lab/ceo-agent",
+    blurb: "Site for custom, adventure and cultural tours across Latin America. The repository is private.",
+    stack: ["Astro"],
+    image: "wayatours",
+    live: "https://wayatours.vercel.app",
+    note: "Private repository",
   },
   {
     id: "echo",
@@ -261,7 +245,7 @@ export const projects = [
     stack: ["Next.js", "TypeScript", "HLS"],
     image: "radartv",
     live: "https://radartv.vercel.app",
-    repo: "https://github.com/0xwaya/radartv",
+    repo: "https://github.com/wayalabs/radartv",
   },
   {
     id: "moon-phases",
@@ -340,26 +324,23 @@ export const experience = [
     ],
     place: "Cincinnati, Ohio",
     bullets: [
-      "Build custom chatbots, lead systems and web platforms for local businesses. Live client work: Urban Stone Collective and Queen City Soundboard.",
-      "Scope every engagement in a one-week discovery with a written brief and go or no-go, then prototype, deploy and hand off.",
-      "Research LangGraph multi-agent orchestration (16-agent CEO Agent System) and sandboxed OpenClaw and Grok operator environments with gated tools and human approval, separate from client delivery.",
+      "Lead with AI agents and orchestration, and manage delivery through a one-week discovery with a written brief and go or no-go, then prototype, deploy and handoff.",
+      "Flagship platform: AI Factory (Next.js 16 and Neon, live demo). Research: LangGraph CEO Agent System (16 agents) and sandboxed OpenClaw and Grok operator environments with gated tools and human approval, separate from client delivery.",
+      "Also ship web platforms, including Queen City Soundboard.",
       "Earlier: full-stack EVM applications and custom contracts on Ethereum and Avalanche.",
     ],
-    skills: ["LangGraph", "Python", "Flask", "Next.js", "TypeScript", "Supabase"],
+    skills: ["LangGraph", "Python", "Next.js", "TypeScript", "Neon", "Supabase"],
   },
   {
     id: "urban-stone",
     company: "Urban Stone Collective",
     logo: null,
-    roles: [{ title: "Owner, operator and backend engineer", dates: "Feb 2014 – Present" }],
+    roles: [{ title: "Owner and operator", dates: "Feb 2014 – Present" }],
     place: "Cincinnati, Ohio and Northern Kentucky",
     bullets: [
-      "Own and operate a granite, quartz and quartzite countertop company, and run its production stack end to end.",
-      "Quote, chat and contractor-estimate intake is emailed through Resend, then filed in a private Supabase CRM that matches contacts by email, phone or company.",
-      "Onyx chat assistant on Ollama with the company playbook as its prompt; contractor portal with magic-link sign-in and Supabase access control.",
-      "Unattended permit lead-sourcer for Hamilton County, Cincinnati and Butler County: emails matched permits to sales and files them in the CRM.",
+      "Own and operate the company. The tech build is a lead system and automation; the case study is public at wayalabs.com and the repository is private.",
     ],
-    skills: ["Next.js", "Vercel", "Supabase", "Resend", "Ollama", "Node.js"],
+    skills: ["Next.js", "Supabase", "Node.js"],
   },
   {
     id: "devrel-uni",
@@ -389,7 +370,7 @@ export const skillGroups = [
   { id: "languages", label: "Languages", items: ["Python", "TypeScript", "JavaScript", "Solidity", "HTML5", "CSS3"] },
   { id: "frontend", label: "Frontend", items: ["React", "Next.js", "Vite", "Tailwind CSS", "Framer Motion", "Three.js"] },
   { id: "backend", label: "Backend", items: ["Node.js", "Flask", "FastAPI", "Express", "Resend"] },
-  { id: "data", label: "Data & cloud", items: ["Supabase", "PostgreSQL", "MongoDB", "Redis", "Docker", "Vercel", "Git"] },
+  { id: "data", label: "Data & cloud", items: ["Neon", "Supabase", "PostgreSQL", "MongoDB", "Redis", "Docker", "Vercel", "Git"] },
   { id: "web3", label: "Web3 (earlier work)", items: ["Ethereum", "Hardhat", "Ethers.js", "IPFS", "Filecoin"] },
 ];
 
@@ -522,8 +503,7 @@ export const education = [
 ];
 
 export const navSections = [
-  { id: "ai", label: "WayaLabs AI" },
-  { id: "infrastructure", label: "Backend" },
+  { id: "ai", label: "Agents" },
   { id: "work", label: "Work" },
   { id: "experience", label: "Experience" },
   { id: "stack", label: "Stack" },

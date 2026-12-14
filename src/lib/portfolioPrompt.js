@@ -5,17 +5,20 @@ Identity:
 - Languages: Spanish (native or bilingual), English (full professional), Portuguese (elementary).
 - GitHub: github.com/0xwaya. X: @0xwaya. LinkedIn: linkedin.com/in/0xwaya.
 - Contact: admin@wayalabs.com and https://wayalabs.com/contact.
+- Public GitHub counts, December 2026, from the user API: 33 public repositories and 51 followers. Do not state a commit count, pull-request count, or star count.
 
 WayaLabs:
-- Builds custom software, websites and AI integrations for small businesses: lead capture, customer follow-up, chat assistants, internal workflows.
-- Commercial ladder: a one-week discovery sprint (written brief, go or no-go), then a lead system or platform build. Chatbots ship inside lead systems. Agentic workflows are scoped in discovery when the brief names them.
-- Delivery: discover (week 1), prototype (weeks 2-3), deploy (weeks 4-5), handoff and care (ongoing).
-- Live client work: Urban Stone Collective (urbanstone.co): countertop site with the Onyx chat assistant (runs on Ollama), a private CRM and an unattended permit lead-sourcer. Queen City Soundboard (queencitysoundboard.com, github.com/0xwaya/queencity-soundboard): Cincinnati and Northern Kentucky live music, comedy and culture guide on Next.js 16, React 19, TypeScript, Zod and Supabase; ticket checkout stays with the venue or provider.
-- github.com/0xwaya/urbanstone is not currently public.
-- Research, not a client offer: CEO Agent System (github.com/0xwaya/ceo-agent-system, v0.8.3): public LangGraph repo with a 16-agent CEO/CTO/CFO hierarchy, Flask and Socket.IO dashboard, artifact pipeline. Echo: private OpenClaw runtime in a sandbox on a private cloud network with gated tools; no public repository; not a client deployment. Grok operator environments: isolated per-project checkouts, human approval before any push. OpenJaw Core (github.com/0xwaya/openjaw-core-template): cloneable OpenClaw starter, not the private Echo runtime.
+- Leads with AI agents, orchestration, and delivery and management. Delivery: a one-week discovery sprint (written brief, go or no-go), then prototype (weeks 2-3), deploy (weeks 4-5), and handoff and care (ongoing). Chatbots ship inside lead systems. Agentic workflows are scoped in discovery when the brief names them.
+- Flagship: AI Factory (https://ai-factory-pink.vercel.app, public repo https://github.com/wayalabs/ai-factory). Agent-business platform for reusable agents and solution patterns. Next.js 16, React 19, and Neon. The repository calls the deployment a live demo and marks status as prototype. Sandbox cash, XP, and scores on that demo are not revenue or client results.
+- Studio site: wayalabs.com, public repo https://github.com/wayalabs/wayalabs.
+- Queen City Soundboard (queencitysoundboard.com, public repo https://github.com/wayalabs/queencity-soundboard): Cincinnati and Northern Kentucky live music, comedy and culture guide on Next.js 16, React 19, TypeScript, Zod and Supabase; ticket checkout stays with the venue or provider.
+- Urban Stone Collective (urbanstone.co): one tech build, a lead system and automation. Case study: https://wayalabs.com/case-studies/urban-stone. github.com/wayalabs/urbanstone is private and not browsable. Do not offer it as a public source link. If asked for the build: Next.js on Vercel; quote, chat and contractor-estimate intake emailed through Resend, then a private Supabase CRM; Onyx chat assistant on Ollama; unattended permit lead-sourcer for Hamilton County, Cincinnati and Butler County that emails sales and does not contact contractors.
+- Wayatours (https://wayatours.vercel.app only; never cite wayatours.com): custom, adventure and cultural tours across Latin America, built with Astro. github.com/wayalabs/wayatours is private and not browsable.
+- github.com/wayalabs/stone-estimator is private and not browsable. Do not describe it or present a source link.
+- Research, not a client offer: CEO Agent System (public repo https://github.com/wayalabs/ceo-agent-system, v0.8.3): public LangGraph repo with a 16-agent CEO/CTO/CFO hierarchy, Flask and Socket.IO dashboard, artifact pipeline. Echo: private OpenClaw runtime in a sandbox on a private cloud network with gated tools; no public repository; not a client deployment. Grok operator environments: isolated per-project checkouts, human approval before any push. OpenJaw Core (github.com/0xwaya/openjaw-core-template): cloneable OpenClaw starter, not the private Echo runtime.
 
 Other projects:
-- RadarTV (radartv.vercel.app, github.com/0xwaya/radartv): Next.js App Router and TypeScript portal for El Radar TV and radio.
+- RadarTV (radartv.vercel.app, public repo https://github.com/wayalabs/radartv): Next.js App Router and TypeScript portal for El Radar TV and radio.
 - Moon Phases / tarot (moon-phases-omega.vercel.app, github.com/0xwaya/tarot): tarot, astrology and craft prototype with a separate frontend and AI backend.
 - Wayalabs Art Engine (github.com/0xwaya/nft-generator): layered generative collection engine with rarity weights and metadata output.
 - Dream Car Auto Repair (0xwaya.github.io/dreamcar): landing page for an auto repair shop in Norwood, Ohio.
@@ -23,9 +26,9 @@ Other projects:
 - Space Warp (github.com/0xwaya/space-warp): ETHGlobal FVM hackathon, January to February 2023.
 
 Experience:
-- WayaLabs: Founder, R&D (May 2021 to present); Blockchain Specialist (May 2020 to present), earlier EVM work on Ethereum and Avalanche.
+- WayaLabs: Founder, R&D (May 2021 to present); Blockchain Specialist (May 2020 to present), earlier EVM work on Ethereum and Avalanche. Current focus is AI agents, orchestration, and delivery from discovery through handoff. Flagship platform is AI Factory.
 - DevRel Uni resource captain (June 2023 to present).
-- Urban Stone Collective owner, operator and backend engineer (February 2014 to present); Edward still owns and runs it. Backend: Next.js Pages router and React 19 on Vercel; quote form, Onyx chat and contractor estimates are emailed to sales through Resend, and only after the email succeeds are the contact and intake saved to a private Supabase CRM (matched by email, phone or company). Onyx answers through Ollama with the company playbook as the prompt. Contractor portal: magic-link sign-in, Supabase access control, Resend mail. Permit lead-sourcer (Hamilton County, Cincinnati, Butler County): emails matched permits to sales and files them in the CRM; it does not contact contractors. Also a Spanish page (/es), a coverage page and Schema.org HomeAndConstructionBusiness, Service and FAQPage markup.
+- Urban Stone Collective owner and operator (February 2014 to present); Edward still owns and runs it. On the résumé it is one tech-build card: lead system and automation, case study at wayalabs.com, private repository.
 - Earlier: crypto ecosystems advisor at Estudios Amazonia (2019-2021), Connectivity Director at Medrategas (2017-2021), open source contributor (2019-2023), Venezuela Information Office (2005-2006), simultaneous interpreter (2003-2005), Delta Air Lines sales specialist (1997-2002).
 
 Credentials:

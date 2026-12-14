@@ -7,7 +7,7 @@ import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import sharp from "sharp";
 import {
-  capabilities, certifications, infrastructure, earlier, education, experience, github, profile, projects, skillGroups, statuses,
+  capabilities, certifications, earlier, education, experience, github, profile, projects, skillGroups, statuses,
 } from "../src/data/profile.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -35,7 +35,7 @@ const caps = capabilities
   .map((c) => `<li><div class="row"><b>${esc(c.title)}</b>${tag(c.status)}</div><p>${esc(c.short)}</p></li>`)
   .join("");
 
-const work = ["wayalabs", "queen-city-soundboard", "ceo-agent-system", "echo", "radartv"]
+const work = ["ai-factory", "ceo-agent-system", "wayatours", "queen-city-soundboard", "urban-stone"]
   .map((id) => byId[id])
   .map(
     (p) => `<li><div class="row"><a href="${link(p)}"><b>${esc(p.name)}</b></a>${tag(p.status)}</div><p>${esc(p.short)} <a class="url" href="${link(p)}">${esc(bare(link(p)))}</a></p></li>`
@@ -49,22 +49,13 @@ const job = (j, bullets) => `<article>
 
 const exp = [
   job(waya, [
-    "Ship custom chatbots, lead systems and web platforms for local businesses. Live client work: Urban Stone Collective and Queen City Soundboard.",
-    "Research LangGraph multi-agent orchestration and sandboxed OpenClaw and Grok operator environments with gated tools and human approval, separate from client delivery.",
+    "Lead with AI agents and orchestration. Delivery: one-week discovery with a written brief and go or no-go, then prototype, deploy and handoff.",
+    "AI Factory (Next.js 16 and Neon) is the flagship platform. Research: LangGraph CEO Agent System and sandboxed OpenClaw and Grok operators, separate from client delivery.",
     "Earlier: full-stack EVM applications and custom contracts on Ethereum and Avalanche.",
   ]),
-  job(stone, ["Own and operate the company since 2014 and run its production backend (see above): Next.js on Vercel, Resend, private Supabase CRM, Ollama chat, permit lead-sourcer."]),
+  job(stone, ["Own and operate the company since 2014. Tech build: lead system and automation, case study on wayalabs.com. Repository is private."]),
   job(devrel, ["Captain-program contributor: technical documentation and learning resources for DevRel cohorts."]),
 ].join("");
-
-const infraBlock = `<div class="infra">
-  <div class="flow">${infrastructure.inputs.map((i) => `<span>${esc(i.label)}</span>`).join("")}<i>&rarr;</i><span class="hl">Next.js on Vercel</span><i>&rarr;</i><span class="hl">Resend to sales@</span><i>&rarr;</i><span class="hl">Private Supabase CRM</span></div>
-  <ul>
-    <li><b>Email first, then store.</b> The CRM write happens only after the email succeeds; contacts are matched by email, phone or company.</li>
-    <li><b>Onyx chat</b> on Ollama with the company playbook as its prompt. <b>Contractor portal</b> with magic-link sign-in and Supabase access control.</li>
-    <li><b>Permit lead-sourcer:</b> unattended job for Hamilton County, Cincinnati and Butler County permits; emails matches to sales and files them in the CRM.</li>
-    <li><b>Search:</b> Schema.org Service and FAQPage markup, coverage page, Spanish page (/es). <a class="url" href="${infrastructure.live}">urbanstone.co</a> · <a class="url" href="${infrastructure.caseStudy}">case study</a></li>
-  </ul></div>`;
 
 const earlierLine = earlier.map((e) => `${esc(e.title)}, ${esc(e.org)} (${esc(e.dates.replace(/\b[A-Z][a-z]{2} /g, "").replace("–", "-"))})`).join(" · ");
 
@@ -139,7 +130,7 @@ p{color:#2b3144}
 .earlier{font-size:6.7pt;color:#5d6478;line-height:1.4;margin-top:3px}
 .side{background:#f5f6fb;border:1px solid #e8eaf3;border-radius:8px;padding:10px 11px}
 .side h2{border-color:#dcdff0}
-.gh{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;text-align:center}
+.gh{display:grid;grid-template-columns:repeat(2,1fr);gap:4px;text-align:center;max-width:2.2in}
 .gh div{background:#fff;border:1px solid #e3e6ee;border-radius:5px;padding:3px 0}
 .gh strong{display:block;font-size:10pt;line-height:1.1;letter-spacing:-.01em}
 .gh span{font-size:5.6pt;color:#5d6478;text-transform:uppercase;letter-spacing:.06em}
@@ -169,8 +160,6 @@ p{color:#2b3144}
   <p class="summary">${esc(profile.summary)}</p>
   <h2>WayaLabs highlights</h2>
   <ul class="list caps">${caps}</ul>
-  <h2>Production backend: Urban Stone Collective</h2>
-  ${infraBlock}
   <h2>Selected work</h2>
   <ul class="list">${work}</ul>
   <h2>Experience</h2>
@@ -179,12 +168,10 @@ p{color:#2b3144}
 <aside class="side">
   <h2>GitHub · 0xwaya</h2>
   <div class="gh">
-    <div><strong>${github.repos}</strong><span>Repos</span></div>
-    <div><strong>${github.commits}</strong><span>Commits</span></div>
-    <div><strong>${github.pullRequests}</strong><span>PRs</span></div>
+    <div><strong>${github.repos}</strong><span>Public repos</span></div>
     <div><strong>${github.followers}</strong><span>Followers</span></div>
   </div>
-  <p style="margin-top:4px">${esc(github.languages.join(", "))}. On GitHub since ${esc(github.joined)}.</p>
+  <p style="margin-top:4px">Public profile, Dec 2026. ${esc(github.languages.join(", "))}. On GitHub since ${esc(github.joined)}.</p>
 
   <h2>Stack</h2>
   <div class="skills">${skills}<div><b>Web3 (earlier)</b><p>${esc(web3.items.join(", "))}</p></div></div>
