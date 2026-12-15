@@ -24,7 +24,7 @@ Vite 6, React 18, Tailwind CSS 3, Framer Motion, React Router, `react-icons` (na
 | `src/data/assets.js` | Maps content keys to bundled images. |
 | `src/sections/`, `src/components/`, `src/pages/` | UI. |
 | `src/assets/` | Portrait, logos, project thumbnails (`shots/`), certificate and POAP images (`certificates/`), GitHub stat cards. |
-| `api/chat.js` | Vercel function that proxies Groq so the key never reaches the browser. |
+| `api/chat.js` | Vercel function that answers from the portfolio notes and, when `GROQ_API_KEY` is set, calls Groq. The key never reaches the browser. |
 | `scripts/build-resume.mjs` | Builds the one-page PDF. |
 | `docs/REVIEW_AND_PLAN.md` | Review findings, what changed, open items. |
 
@@ -51,8 +51,10 @@ This rewrites `public/Edward-Mercado-Resume.pdf` (one Letter page, clickable lin
 
 | Variable | Where | Purpose |
 |---|---|---|
-| `GROQ_API_KEY` | Vercel project env | Enables `/api/chat` in production. Without it the chat page shows an unavailable message. |
-| `VITE_GROQ_API_KEY` | Local `.env` only | Optional dev shortcut that calls Groq directly from the browser. Never set it in production. |
+| `GROQ_API_KEY` | Vercel project env, Production (and Preview if preview chats should use the model) | Server-side only. `api/chat.js` reads `process.env.GROQ_API_KEY`. Never prefix it with `VITE_` or any other name that Vite inlines into the browser bundle. |
+| `GROQ_MODEL` | Optional, same Vercel env | Overrides the Groq model. The default is `openai/gpt-oss-120b`. |
+
+Without `GROQ_API_KEY`, `/api/chat` still answers from the portfolio notes. With the key set, those notes are the system prompt for Groq. Do not set a model key in `.env` files that Vite loads (`VITE_*`).
 
 ## License
 

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { brand } from "../data/assets";
-import { askAssistant, modelLabel } from "../lib/chatClient";
+import { askAssistant } from "../lib/chatClient";
 
 const GREETING = {
   role: "assistant",
@@ -43,8 +43,8 @@ const Playground = () => {
       <p className="eyebrow">Playground</p>
       <h1 className="h2">Ask the portfolio</h1>
       <p className="lede">
-        A small assistant grounded in the facts on this site. Answers come from {modelLabel} through a server-side
-        function, so no API key is shipped to your browser.
+        A small assistant grounded in the facts on this site. Questions go to a server-side function, so no API key is
+        shipped to your browser.
       </p>
 
       <div className="card mt-8 flex max-w-3xl flex-col overflow-hidden">
@@ -52,7 +52,7 @@ const Playground = () => {
           <img src={brand.wayalabsMark} alt="" width="32" height="32" className="h-8 w-8 rounded-lg" />
           <div>
             <p className="text-sm font-semibold text-white">Portfolio assistant</p>
-            <p className="text-xs text-muted">Groq · {modelLabel}</p>
+            <p className="text-xs text-muted">Grounded in this page</p>
           </div>
           {started && (
             <button type="button" onClick={() => setMessages([GREETING])} className="btn-ghost ml-auto px-3 py-1.5 text-xs">
@@ -113,6 +113,7 @@ const Playground = () => {
                 send(input);
               }
             }}
+            maxLength={2000}
             placeholder="Ask a question…"
             className="max-h-32 min-h-[2.75rem] flex-1 resize-none rounded-xl border border-line bg-raised px-4 py-3 text-sm text-white placeholder:text-muted"
           />
