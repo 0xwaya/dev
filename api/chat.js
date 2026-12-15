@@ -121,17 +121,19 @@ export default async function handler(req, res) {
   if (!apiKey) return fallback();
 
   try {
+    const model = process.env.GROQ_MODEL || "openai/gpt-oss-120b";
+    // GPT-OSS rejects reasoning_format. include_reasoning keeps the answer in message.content.
+    const reasoning = model.includes("gpt-oss") ? { reasoning_effort: "low", include_reasoning: false } : {};
     const upstream = await fetch("https://api.groq.com/openai/v1/chat/completions", {
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${apiKey}` },
       signal: AbortSignal.timeout(20000),
       body: JSON.stringify({
-        model: process.env.GROQ_MODEL || "openai/gpt-oss-120b",
+        model,
         messages: [{ role: "system", content: SYSTEM_PROMPT }, ...parsed.messages],
         max_completion_tokens: 700,
         temperature: 0.4,
-        reasoning_effort: "low",
-        reasoning_format: "hidden",
+        ...reasoning,
       }),
     });
     const data = await upstream.json().catch(() => ({}));
