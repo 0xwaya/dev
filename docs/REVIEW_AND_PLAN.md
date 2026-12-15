@@ -32,8 +32,8 @@ Needs a decision or a data source:
 
 Operational:
 
-- Set `GROQ_API_KEY` in the Vercel project, or `/api/chat` reports unavailable.
-- `api/chat.js` has no rate limiting. Add one (for example Vercel Firewall or an edge counter) before promoting `/play`.
+- Set `GROQ_API_KEY` in the Vercel project (Production) for model answers. The function reads that name server-side only. Do not add a `VITE_` copy. Optional `GROQ_MODEL` overrides the default `openai/gpt-oss-120b` (`llama-3.3-70b-versatile` was shut down for Groq developer-tier keys on 16 Aug 2026). Until the key is set, `/api/chat` answers from the portfolio notes.
+- `/api/chat` rate-limits by IP in process memory (10 requests per minute per instance). That counter does not span serverless instances.
 - GitHub public repos and followers in `profile.js` are a December 2026 snapshot from the public user API (33 repos, 51 followers). Commit, pull-request and star totals are omitted because that API does not expose a reliable lifetime count.
 
 ## Next ideas
