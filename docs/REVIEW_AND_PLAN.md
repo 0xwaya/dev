@@ -24,17 +24,17 @@ Needs a decision or a data source:
 
 - LinkedIn experience dates are masked in the public view and could not be compared. A LinkedIn data export would settle this.
 - Cincinnati State appears on the LinkedIn header but not in the data. It is left out until confirmed.
-- Urban Stone Collective is shown as current (Feb 2014 to present), confirmed by the owner, with its backend highlighted. C&E Granite was removed at the owner's request.
+- Urban Stone Collective is shown as current (Feb 2014 to present), confirmed by the owner, as one tech-build card (lead system and automation, case study on wayalabs.com). C&E Granite was removed at the owner's request.
 - The "Blockchain Specialist" role shows "Present" on LinkedIn but is treated as earlier work here.
 - FVM Space Warp POAP is dated 20 Jan 2023 on-chain; LinkedIn says Feb 2023. The POAP date is used.
 - The Tarot (Moon Phases) repo README calls it a static prototype; it is labelled that way.
-- `github.com/0xwaya/urbanstone` and the Echo repo are private (404), so those cards link to the live site or case study instead.
+- `github.com/wayalabs/urbanstone`, `github.com/wayalabs/wayatours` and `github.com/wayalabs/stone-estimator` are private, so those repositories are not linked as browsable source. Echo has no public repository. Urban Stone links to the live site and case study. Wayatours links only to https://wayatours.vercel.app.
 
 Operational:
 
 - Set `GROQ_API_KEY` in the Vercel project, or `/api/chat` reports unavailable.
 - `api/chat.js` has no rate limiting. Add one (for example Vercel Firewall or an edge counter) before promoting `/play`.
-- GitHub numbers (repos, commits, PRs, stars, followers) are a snapshot in `profile.js`. Refresh them when updating the PDF.
+- GitHub public repos and followers in `profile.js` are a December 2026 snapshot from the public user API (33 repos, 51 followers). Commit, pull-request and star totals are omitted because that API does not expose a reliable lifetime count.
 
 ## Next ideas
 

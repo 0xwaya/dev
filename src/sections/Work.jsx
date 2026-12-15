@@ -78,8 +78,8 @@ const Work = () => {
   return (
     <section id="work" className="section">
       <SectionHeading eyebrow="Selected work" title="Projects and repositories">
-        Live client work first, then research, templates and earlier builds. Thumbnails are snapshots of the live
-        sites and case studies.
+        AI Factory leads, then other live sites, research, templates and earlier builds. Thumbnails are snapshots of
+        the live sites and case studies.
       </SectionHeading>
 
       <div className="mt-8 flex flex-wrap gap-2" role="group" aria-label="Filter projects">
